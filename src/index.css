@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Noto+Serif+SC:wght@300;400;500&family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Almendra+Display&family=Almendra:ital,wght@0,400;0,700;1,400&family=ZCOOL+XiaoWei&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Helvetica Neue", Arial, sans-serif;
+  --font-serif: "Old Standard TT", "Georgia", "Noto Serif SC", serif;
+  --font-folk: "Almendra Display", "Old Standard TT", "ZCOOL XiaoWei", serif;
+  --font-body: "Almendra", "Old Standard TT", "Noto Serif SC", serif;
+  --font-zh-heading: "ZCOOL XiaoWei", "Noto Serif SC", serif;
+  
+  --color-folk-red: #8b0000;
+  --color-folk-white: #e0d8c0;
+  --color-folk-black: #0d0d0d;
+  --color-folk-dark: #1a1a15;
+  --color-folk-green: #1b2e2e;
+  --color-folk-gold: #a68b4c;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-folk-black);
+    background-image: 
+      radial-gradient(circle at 2px 2px, rgba(166, 139, 76, 0.03) 1px, transparent 0);
+    background-size: 32px 32px;
+  }
+}
